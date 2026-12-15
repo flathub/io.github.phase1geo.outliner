@@ -40,8 +40,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/phase1geo/Outliner.git
-        tag: 2.0.1
-        commit: e15b30d94af310bc9f82228f6d0fd8533b44e573
+        tag: 2.1.0
+        commit: f278a13a8278a61dd3b6ece0bee69dd97dd0ed98
         x-checker-data:
           type: json
           url: https://api.github.com/repos/phase1geo/Outliner/releases/latest
